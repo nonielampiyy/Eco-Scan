@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoScan - Sustainable Fashion Scanner</title>
+<style>
+:root {
+  --green: #2e7d32;
+  --light-green: #a5d6a7;
+  --cream: #f5f5dc;
+  --dark: #1b1b1b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+}
+
+header {
+  background: linear-gradient(to right, var(--green), var(--light-green));
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: white;
+  color: var(--green);
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background: #e8f5e9;
+  text-align: center;
+}
+
+.stat h2 {
+  color: var(--green);
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.features {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.steps {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.step {
+  flex: 1;
+  min-width: 200px;
+  background: #e8f5e9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.testimonial {
+  font-style: italic;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+input, button {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: var(--green);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .stats, .features, .steps {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Scan Your Style. Know Its Impact.</h1>
+  <p>EcoScan helps you make smarter fashion choices with instant sustainability insights.</p>
+  <a href="#signup" class="btn">Scan Your First Item</a>
+</header>
+
+<div class="stats">
+  <div class="stat">
+    <h2>92M</h2>
+    <p>Tonnes of textile waste yearly</p>
+  </div>
+  <div class="stat">
+    <h2>10%</h2>
+    <p>Of global carbon emissions</p>
+  </div>
+  <div class="stat">
+    <h2>85%</h2>
+    <p>Clothes end up in landfill</p>
+  </div>
+</div>
+
+<section>
+  <h2>The Problem</h2>
+  <p>Consumers lack transparency about how their clothing is made, making it difficult to make environmentally responsible choices.</p>
+</section>
+
+<section>
+  <h2>Our Solution</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Barcode Scanning</h3>
+      <p>Instantly scan clothing tags to access product data.</p>
+    </div>
+    <div class="card">
+      <h3>Sustainability Score</h3>
+      <p>Understand the environmental impact with a simple rating.</p>
+    </div>
+    <div class="card">
+      <h3>Eco Alternatives</h3>
+      <p>Discover better, more sustainable options.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>1. Scan</h3>
+      <p>Use your phone to scan the barcode.</p>
+    </div>
+    <div class="step">
+      <h3>2. Analyze</h3>
+      <p>Get instant sustainability insights.</p>
+    </div>
+    <div class="step">
+      <h3>3. Choose Better</h3>
+      <p>Make informed, eco-friendly decisions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="testimonial">
+  <p>"EcoScan changed the way I shop. I now feel confident that my purchases align with my values."</p>
+  <strong>- Alex, Student User</strong>
+</section>
+
+<section id="signup">
+  <h2>Get Early Access</h2>
+  <form onsubmit="handleSubmit(event)">
+    <input type="email" placeholder="Enter your email" required>
+    <button type="submit">Sign Up</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 EcoScan | Sustainable Fashion for All</p>
+</footer>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  alert("Thank you for signing up!");
+}
+</script>
+
+</body>
+</html>
